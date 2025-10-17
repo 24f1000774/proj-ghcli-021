@@ -30,6 +30,10 @@ node index.js
 4. **Test API endpoint:**
 Send POST requests with JSON as described in the project.
 
+Example API Request
+Send a test POST request:
+Invoke-WebRequest -Uri "http://localhost:3000/api-endpoint" -Method POST -Body '{"email":"24f1000774@ds.study.iitm.ac.in","secret":"MY_SECRET_VALUE","task":"proj-ghcli-021","round":1,"brief":"Create a minimal site with welcome message","checks":["MIT license", "README"],"evaluation_url":"https://httpbin.org/status/200","attachments":[]}' -ContentType "application/json"
+
 ## Project Structure
 - `index.html` — The main web page
 - `script.js` — JavaScript logic for the app
